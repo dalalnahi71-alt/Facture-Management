@@ -1,0 +1,1 @@
+// Profile values and sign-out behavior are provided by app.js.
