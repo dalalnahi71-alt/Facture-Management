@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InvoiceFlow — Sign in</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">IF</span><span>InvoiceFlow</span></a>
+      <div class="auth-visual-copy">
+        <span class="eyebrow">INVOICE MANAGEMENT, SIMPLIFIED</span>
+        <h1>Clarity for every<br><em>transaction.</em></h1>
+        <p>Manage clients, track invoices and keep every payment in view — all in one place.</p>
+      </div>
+      <div class="visual-foot"><span class="visual-dot"></span> Your business, in good order.</div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-language"><select class="language-select" data-language-select aria-label="Language"><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option></select></div><div class="auth-mobile-brand"><a class="brand" href="index.html"><span class="brand-mark">IF</span><span>InvoiceFlow</span></a></div>
+      <div class="auth-card">
+        <span class="eyebrow" id="authEyebrow">WELCOME BACK</span>
+        <h2 id="authTitle">Sign in to your account</h2>
+        <p class="muted" id="authSubtitle">Enter your details to access your workspace.</p>
+        <div class="alert hidden" id="authAlert" role="alert"></div>
+        <form id="authForm">
+          <div class="field hidden" id="nameField">
+            <label for="name">Full name</label>
+            <input id="name" name="name" autocomplete="name" maxlength="100" placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters">
+          </div>
+          <button class="btn btn-primary btn-wide" id="authSubmit" type="submit">Sign in <span>→</span></button>
+        </form>
+        <p class="auth-switch" id="authSwitch">New to InvoiceFlow? <button type="button" class="text-button" id="switchAuth">Create an account</button></p>
+        <p class="auth-note">Secure access protected by your backend authentication service.</p>
+      </div>
+      <footer class="auth-footer">© <span id="year"></span> InvoiceFlow</footer>
+    </section>
+  </main>
+  <script src="js/config.js"></script><script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
